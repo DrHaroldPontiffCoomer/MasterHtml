@@ -1,0 +1,41 @@
+body {
+    background-image: url('img/background/background.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+
+.hero {
+    position: relative;
+    min-height: 600px;
+
+    background-image: url("img/background/saga.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.saga-logo {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+
+    width: 180px;
+    height: auto;
+
+    z-index: 2;
+}
+
+.info-card {
+    position: absolute;
+    z-index: 1;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    padding: 60px 20px;
+
+    background: rgba(0, 0, 0, 0.9);
+    color: white;
+    text-align: center;
+}
